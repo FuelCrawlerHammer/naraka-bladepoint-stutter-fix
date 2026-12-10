@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fuelcrawlerhammer.github.io/naraka-bladepoint-stutter-fix/sitemap.xml
